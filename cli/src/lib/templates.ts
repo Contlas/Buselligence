@@ -227,7 +227,7 @@ bus deploy
 bus test agent ${name.toLowerCase().replace(/\s+/g, "_")}_agent
 \`\`\`
 
-Built with [Buselligence](https://github.com/Salestrics/Buselligence) AI Runtime.
+Built with [Buselligence](https://github.com/Contlas/Buselligence) AI Runtime.
 `,
     },
   ];

@@ -6,7 +6,7 @@ import {
   PROJECT_NAME,
   TRADEMARK_SHORT,
 } from "../lib/brand";
-import { SalestricsLink } from "./SalestricsLink";
+import { ContlasLink } from "./ContlasLink";
 
 interface BrandFooterProps {
   /** Show extended trademark notice (landing/about pages). */
@@ -21,7 +21,7 @@ export function BrandFooter({ extended = false, className = "" }: BrandFooterPro
         <div className="flex flex-col items-center justify-between gap-4 text-sm text-slate-500 md:flex-row">
           <div className="max-w-xl text-center md:text-left">
             <p>
-              © {copyrightYear()} <SalestricsLink />
+              © {copyrightYear()} <ContlasLink />
             </p>
             <p className="mt-1">{TRADEMARK_SHORT}</p>
             <p className="mt-1 text-xs text-slate-600">
@@ -42,7 +42,7 @@ export function BrandFooter({ extended = false, className = "" }: BrandFooterPro
               Workspace
             </Link>
             <a
-              href="https://github.com/Salestrics/Buselligence/blob/main/docs/TRADEMARK.md"
+              href="https://github.com/Contlas/Buselligence/blob/main/docs/TRADEMARK.md"
               target="_blank"
               rel="noreferrer"
               className="hover:text-slate-300"
@@ -50,7 +50,7 @@ export function BrandFooter({ extended = false, className = "" }: BrandFooterPro
               Trademark
             </a>
             <a
-              href="https://github.com/Salestrics/Buselligence"
+              href="https://github.com/Contlas/Buselligence"
               target="_blank"
               rel="noreferrer"
               className="inline-flex items-center gap-1 hover:text-slate-300"

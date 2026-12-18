@@ -1,11 +1,11 @@
 {
   "name": "@buselligence/cli",
   "version": "1.0.0",
-  "description": "The Buselligence Project CLI — infrastructure for AI-powered applications (MIT). Buselligence™ is a trademark of Salestrics Inc.",
+  "description": "The Buselligence Project CLI — infrastructure for AI-powered applications (MIT). Buselligence™ is a trademark of Contlas Inc.",
   "license": "MIT",
   "author": {
-    "name": "Salestrics Inc.",
-    "url": "https://www.salestrics.com"
+    "name": "Contlas Inc.",
+    "url": "https://contlas.com"
   },
   "type": "module",
   "bin": {

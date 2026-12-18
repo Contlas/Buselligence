@@ -2,7 +2,7 @@ import { type FormEvent, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { AlertCircle, Loader2, UserPlus } from "lucide-react";
 import { Navbar } from "../components/Navbar";
-import { SalestricsLink } from "../components/SalestricsLink";
+import { ContlasLink } from "../components/ContlasLink";
 import { signUp } from "../lib/auth-client";
 
 export function SignUpPage() {
@@ -113,7 +113,7 @@ export function SignUpPage() {
           </p>
           <p className="mt-8 text-center text-xs text-slate-600">
             The Buselligence Project · MIT · Buselligence™ is a trademark of{" "}
-            <SalestricsLink className="hover:text-slate-400" />.
+            <ContlasLink className="hover:text-slate-400" />.
           </p>
         </div>
       </main>

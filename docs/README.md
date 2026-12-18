@@ -1,6 +1,6 @@
 # The Buselligence Project — Documentation
 
-**Open-source AI runtime by Salestrics Inc.** Source code: MIT License. Buselligence™ and The Buselligence Project™ are trademarks of Salestrics Inc. See [TRADEMARK.md](./TRADEMARK.md).
+**Open-source AI runtime by Contlas Inc.** Source code: MIT License. Buselligence™ and The Buselligence Project™ are trademarks of Contlas Inc. See [TRADEMARK.md](./TRADEMARK.md).
 
 ## Getting Started
 

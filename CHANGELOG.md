@@ -69,4 +69,4 @@ Format based on [Keep a Changelog](https://keepachangelog.com/).
 
 - BI Platform — semantic layer, connectors, analyst agents, dashboards
 
-[8.0.0]: https://github.com/Salestrics/Buselligence/compare/v7.0.0...v8.0.0
+[8.0.0]: https://github.com/Contlas/Buselligence/compare/v7.0.0...v8.0.0

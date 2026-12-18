@@ -37,7 +37,7 @@ export function Scene7CTA() {
             marginTop: 20,
           }}
         >
-          github.com/Salestrics/Buselligence
+          github.com/Contlas/Buselligence
         </div>
         <div style={{ opacity: ctaOpacity, color: BRAND.text, fontSize: 22, fontFamily: BRAND.fontFamily }}>
           Give everyone the power of AI.

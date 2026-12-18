@@ -2,7 +2,7 @@
 name = "buselligence-desktop"
 version = "1.0.0"
 description = "Buselligence Desktop Runtime"
-authors = ["Salestrics"]
+authors = ["Contlas Inc."]
 edition = "2021"
 
 [build-dependencies]

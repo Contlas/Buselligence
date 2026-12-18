@@ -2,16 +2,16 @@
   "name": "buselligence",
   "version": "8.0.0",
   "type": "module",
-  "description": "The Buselligence Project — open-source AI runtime by Salestrics Inc. (MIT). Buselligence™ is a trademark of Salestrics Inc.",
+  "description": "The Buselligence Project — open-source AI runtime by Contlas Inc. (MIT). Buselligence™ is a trademark of Contlas Inc.",
   "license": "MIT",
   "author": {
-    "name": "Salestrics Inc.",
-    "url": "https://www.salestrics.com"
+    "name": "Contlas Inc.",
+    "url": "https://contlas.com"
   },
-  "homepage": "https://github.com/Salestrics/Buselligence",
+  "homepage": "https://github.com/Contlas/Buselligence",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Salestrics/Buselligence.git"
+    "url": "https://github.com/Contlas/Buselligence.git"
   },
   "scripts": {
     "dev": "concurrently -n server,client -c blue,green \"npm run dev --prefix server\" \"npm run dev --prefix client\"",

@@ -1,6 +1,6 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "Buselligence by Salestrics",
+  "productName": "Buselligence by Contlas",
   "version": "1.0.0",
   "identifier": "com.salestrics.buselligence",
   "build": {
@@ -12,7 +12,7 @@
   "app": {
     "windows": [
       {
-        "title": "Buselligence by Salestrics",
+        "title": "Buselligence by Contlas",
         "width": 1400,
         "height": 900,
         "minWidth": 1024,

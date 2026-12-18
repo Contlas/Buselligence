@@ -1,8 +1,8 @@
-# Buselligence by Salestrics — Desktop Runtime
+# Buselligence by Contlas — Desktop Runtime
 
 **Your AI development environment in one click.**
 
-> Part of **The Buselligence Project** (MIT). Buselligence™ is a trademark of Salestrics Inc. See [TRADEMARK.md](./TRADEMARK.md).
+> Part of **The Buselligence Project** (MIT). Buselligence™ is a trademark of Contlas Inc. See [TRADEMARK.md](./TRADEMARK.md).
 
 Native AI development environment — open source and extensible.
 
@@ -83,7 +83,7 @@ Checkpoints before AI changes — rollback available.
 ### 9. Multi-Workspace Manager
 
 ```
-Salestrics      ✓ Running
+Contlas      ✓ Running
 Client Project  ✓ Running
 AI Experiment   ○ Stopped
 ```

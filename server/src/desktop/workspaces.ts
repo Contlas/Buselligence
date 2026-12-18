@@ -136,16 +136,16 @@ export function seedDemoWorkspaces(userId: string): void {
   const existing = listWorkspaces(userId);
   if (existing.length > 0) return;
 
-  provisionWorkspace(userId, "Salestrics/Buselligence");
+  provisionWorkspace(userId, "Contlas/Buselligence");
   const ws = listWorkspaces(userId)[0];
   if (ws) {
-    db.prepare("UPDATE desktop_workspaces SET name = 'Salestrics' WHERE id = ?").run(ws.id);
+    db.prepare("UPDATE desktop_workspaces SET name = 'Contlas' WHERE id = ?").run(ws.id);
   }
 
   const id2 = randomUUID();
   const intel = scanProject("sales-dashboard", ["React", "TypeScript", "Node.js", "PostgreSQL"]);
   db.prepare(
     `INSERT INTO desktop_workspaces (id, user_id, name, repo_name, stack, status, framework, intelligence, github_org)
-     VALUES (?, ?, 'Client Project', 'sales-dashboard', ?, 'stopped', ?, ?, 'Salestrics')`
+     VALUES (?, ?, 'Client Project', 'sales-dashboard', ?, 'stopped', ?, ?, 'Contlas')`
   ).run(id2, userId, JSON.stringify(intel.detected), intel.framework, JSON.stringify(intel));
 }

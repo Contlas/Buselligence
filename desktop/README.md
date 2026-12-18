@@ -1,10 +1,10 @@
-# Buselligence by Salestrics — Desktop
+# Buselligence by Contlas — Desktop
 
 **Your AI development environment in one click.**
 
-Native desktop runtime built with **Tauri** — part of **The Buselligence Project** from Salestrics Inc.
+Native desktop runtime built with **Tauri** — part of **The Buselligence Project** from Contlas Inc.
 
-> Official desktop builds are distributed as **Buselligence by Salestrics**. Source code is MIT licensed. Buselligence™ and The Buselligence Project™ are trademarks of Salestrics Inc. See [docs/TRADEMARK.md](../docs/TRADEMARK.md).
+> Official desktop builds are distributed as **Buselligence by Contlas**. Source code is MIT licensed. Buselligence™ and The Buselligence Project™ are trademarks of Contlas Inc. See [docs/TRADEMARK.md](../docs/TRADEMARK.md).
 
 ## Download
 

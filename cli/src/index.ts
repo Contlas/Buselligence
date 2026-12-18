@@ -29,7 +29,7 @@ function showHello(): void {
   logo();
   heading("Hello World — 60 seconds to wow");
   nextSteps([
-    "git clone https://github.com/Salestrics/Buselligence && cd Buselligence",
+    "git clone https://github.com/Contlas/Buselligence && cd Buselligence",
     "npm install && npm run setup",
     "npm run dev",
     "Open http://localhost:5173/start",

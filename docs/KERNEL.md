@@ -2,7 +2,7 @@
 
 **The open-source runtime for building, running, and extending AI-powered applications.**
 
-*Part of The Buselligence Project (MIT). Buselligence™ is a trademark of Salestrics Inc. See [TRADEMARK.md](./TRADEMARK.md).*
+*Part of The Buselligence Project (MIT). Buselligence™ is a trademark of Contlas Inc. See [TRADEMARK.md](./TRADEMARK.md).*
 
 ## Primitive
 
