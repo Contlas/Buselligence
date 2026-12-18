@@ -2,7 +2,7 @@
 
 > AI should be programmable, extensible, and owned by everyone.
 
-*The Buselligence Project — open source (MIT). Buselligence™ is a trademark of Salestrics Inc.*
+*The Buselligence Project — open source (MIT). Buselligence™ is a trademark of Contlas Inc.*
 
 ## The problem
 

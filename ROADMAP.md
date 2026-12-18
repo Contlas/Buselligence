@@ -1,6 +1,6 @@
 # Roadmap
 
-**The Buselligence Project** — open source (MIT). Buselligence™ is a trademark of Salestrics Inc.
+**The Buselligence Project** — open source (MIT). Buselligence™ is a trademark of Contlas Inc.
 
 Buselligence v8 establishes the kernel primitive. Future work focuses on ecosystem growth, not feature sprawl.
 

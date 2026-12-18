@@ -6,9 +6,9 @@ const RESET = "\x1b[0m";
 
 export function logo(): void {
   console.log(`
-${CYAN}${BOLD}  Buselligence by Salestrics${RESET}
+${CYAN}${BOLD}  Buselligence by Contlas${RESET}
 ${DIM}  The Buselligence Project — open-source AI runtime (MIT)${RESET}
-${DIM}  Buselligence™ is a trademark of Salestrics Inc. · https://www.salestrics.com${RESET}
+${DIM}  Buselligence™ is a trademark of Contlas Inc. · https://contlas.com${RESET}
 `);
 }
 

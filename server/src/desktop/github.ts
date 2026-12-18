@@ -20,7 +20,7 @@ export interface GitHubOrg {
 }
 
 export const DEMO_ORGS: GitHubOrg[] = [
-  { id: "1", name: "Salestrics", login: "Salestrics" },
+  { id: "1", name: "Contlas", login: "Contlas" },
   { id: "2", name: "Personal", login: "personal" },
 ];
 
@@ -28,8 +28,8 @@ export const DEMO_REPOS: GitHubRepo[] = [
   {
     id: "r1",
     name: "sales-dashboard",
-    fullName: "Salestrics/sales-dashboard",
-    org: "Salestrics",
+    fullName: "Contlas/sales-dashboard",
+    org: "Contlas",
     description: "Sales analytics dashboard with AI insights",
     language: "TypeScript",
     defaultBranch: "main",
@@ -37,8 +37,8 @@ export const DEMO_REPOS: GitHubRepo[] = [
   {
     id: "r2",
     name: "Buselligence",
-    fullName: "Salestrics/Buselligence",
-    org: "Salestrics",
+    fullName: "Contlas/Buselligence",
+    org: "Contlas",
     description: "Open-source AI runtime",
     language: "TypeScript",
     defaultBranch: "main",

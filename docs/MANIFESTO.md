@@ -1,6 +1,6 @@
 # The Buselligence Manifesto
 
-*The Buselligence Project — open source (MIT). Buselligence™ and The Buselligence Project™ are trademarks of Salestrics Inc.*
+*The Buselligence Project — open source (MIT). Buselligence™ and The Buselligence Project™ are trademarks of Contlas Inc.*
 
 ## AI for Everyone. Owned by Everyone.
 

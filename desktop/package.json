@@ -1,10 +1,10 @@
 {
   "name": "buselligence-desktop",
   "version": "1.0.0",
-  "description": "Buselligence by Salestrics — native AI development environment (MIT). Buselligence™ is a trademark of Salestrics Inc.",
+  "description": "Buselligence by Contlas — native AI development environment (MIT). Buselligence™ is a trademark of Contlas Inc.",
   "author": {
-    "name": "Salestrics Inc.",
-    "url": "https://www.salestrics.com"
+    "name": "Contlas Inc.",
+    "url": "https://contlas.com"
   },
   "private": true,
   "scripts": {

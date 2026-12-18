@@ -100,7 +100,7 @@ export function WhyPage() {
               Explore kernel
             </Link>
             <a
-              href="https://github.com/Salestrics/Buselligence/blob/main/docs/README.md"
+              href="https://github.com/Contlas/Buselligence/blob/main/docs/README.md"
               className="inline-flex items-center gap-2 rounded-full border border-white/10 px-5 py-2.5 text-sm text-slate-300 hover:border-white/20"
             >
               <GitBranch className="h-4 w-4" />

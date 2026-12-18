@@ -1,6 +1,6 @@
 # Development Guide
 
-Part of **The Buselligence Project** (MIT). Buselligence™ is a trademark of Salestrics Inc. See [docs/TRADEMARK.md](docs/TRADEMARK.md).
+Part of **The Buselligence Project** (MIT). Buselligence™ is a trademark of Contlas Inc. See [docs/TRADEMARK.md](docs/TRADEMARK.md).
 
 ## Prerequisites
 
@@ -10,7 +10,7 @@ Part of **The Buselligence Project** (MIT). Buselligence™ is a trademark of Sa
 ## Setup
 
 ```bash
-git clone https://github.com/Salestrics/Buselligence.git
+git clone https://github.com/Contlas/Buselligence.git
 cd Buselligence
 npm install
 npm run setup

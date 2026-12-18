@@ -80,4 +80,4 @@ pip install kokoro-onnx soundfile numpy
 - Accent: `#0164ff`
 - Logo: `Buselligence_Logo` (do not modify)
 
-© [Salestrics Inc.](https://www.salestrics.com)
+© [Contlas Inc.](https://contlas.com)

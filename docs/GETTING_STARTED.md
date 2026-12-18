@@ -10,7 +10,7 @@ Get from zero to wow in 60 seconds.
 ## 1. Clone and install
 
 ```bash
-git clone https://github.com/Salestrics/Buselligence.git
+git clone https://github.com/Contlas/Buselligence.git
 cd Buselligence
 npm install
 npm run setup
@@ -111,6 +111,6 @@ npm run bus -- evaluate software_engineer "Generate REST API"
 
 ## Branding and trademark
 
-The Buselligence Project source code is MIT licensed. Buselligence™, The Buselligence Project™, and related logos are trademarks of Salestrics Inc. See [TRADEMARK.md](./TRADEMARK.md).
+The Buselligence Project source code is MIT licensed. Buselligence™, The Buselligence Project™, and related logos are trademarks of Contlas Inc. See [TRADEMARK.md](./TRADEMARK.md).
 
 **No AI responses:** Add your API key in Settings (BYOK) or set `OPENAI_API_KEY` in `.env`.

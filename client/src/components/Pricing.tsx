@@ -156,7 +156,7 @@ export function Pricing() {
 
           <div className="mt-10 text-center">
             <a
-              href="https://github.com/Salestrics/Buselligence"
+              href="https://github.com/Contlas/Buselligence"
               target="_blank"
               rel="noreferrer"
               className="inline-flex items-center gap-2 text-sm text-slate-400 hover:text-white"

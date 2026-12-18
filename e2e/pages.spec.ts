@@ -20,7 +20,7 @@ test.describe("Public pages load", () => {
   test("landing page shows trademark attribution", async ({ page }) => {
     await page.goto("/");
     await expect(
-      page.getByText(/Buselligence™ and The Buselligence Project™ are trademarks of Salestrics Inc/i)
+      page.getByText(/Buselligence™ and The Buselligence Project™ are trademarks of Contlas Inc/i)
     ).toBeVisible();
   });
 });
